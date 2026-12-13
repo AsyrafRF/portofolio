@@ -1,7 +1,7 @@
 # Profile Account
 Email: asrafrf@gmail.com\
 LinkedIn: [linkedin.com/in/asyraf-rais-fadhil](https://www.linkedin.com/in/asyraf-rais-fadhil/)\
-Website: [s.id/asrafa](https://s.id/asrafa)
+Website: [asrafa.online](https://asrafa.online)
 
 # Academic Portfolio (EN)
 
